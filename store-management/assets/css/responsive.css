@@ -1,0 +1,19 @@
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .pos-grid {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .app-layout {
+        flex-direction: column;
+    }
+    aside {
+        width: 100% !important;
+        min-height: auto !important;
+        border-right: none !important;
+        border-bottom: 1px solid #e5e7eb;
+    }
+}

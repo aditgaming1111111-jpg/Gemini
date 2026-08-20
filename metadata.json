@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Manajemen Toko",
+  "description": "Sistem Manajemen Toko berbasis web dengan Role Based Access Control (RBAC) untuk Admin, Kasir (POS), dan Gudang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

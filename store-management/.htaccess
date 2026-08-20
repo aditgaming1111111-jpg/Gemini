@@ -1,0 +1,22 @@
+# Security & Routing Configuration
+# Section 48 PRD
+
+# Disable directory listing
+Options -Indexes
+
+Options -Indexes
+Options +FollowSymLinks
+RewriteEngine On
+
+# Protect sensitive folders & files
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(config|core|database|storage|vendor)/ - [F,L,NC]
+    RewriteRule \.(sql|log|env|json|lock)$ - [F,L,NC]
+</IfModule>
+
+# Prevent access to dot files
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
